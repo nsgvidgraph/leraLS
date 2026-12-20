@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- Просим поисковики не показывать эту страницу в выдаче -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#2a1d2e">
+  <title>Наша история 🤍</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+
+  <!-- ============ 0. КАЛИТКА: вводим дату ============ -->
+  <div id="gate">
+    <div class="gate-card">
+      <div class="gate-heart">🤍</div>
+      <h1>Привет, зайка</h1>
+      <p>Здесь спрятана наша история.<br>Чтобы открыть её, введи дату, когда мы стали «мы».</p>
+      <form id="gateForm" autocomplete="off">
+        <input id="gateInput" type="text" inputmode="numeric" placeholder="ДД.ММ.ГГГГ" maxlength="10" aria-label="Дата">
+        <button type="submit">Открыть</button>
+      </form>
+      <p id="gateMsg" class="gate-msg"></p>
+    </div>
+  </div>
+
+  <!-- ============ ВСЯ ИСТОРИЯ (скрыта, пока не введена дата) ============ -->
+  <main id="story" hidden>
+
+    <!-- Вступление -->
+    <section class="intro">
+      <div class="wrap">
+        <p class="kicker reveal">26.06.2026 — 26.12.2026</p>
+        <h2 class="intro-title reveal">Полгода.<br>Наша история</h2>
+        <div class="together reveal">
+          <p class="together-label">Мы вместе уже</p>
+          <p class="together-big"><span id="tgDays">0</span> <span id="tgDaysWord">дней</span></p>
+          <p class="together-small" id="tgRest">&nbsp;</p>
+        </div>
+        <p class="intro-sub reveal">Листай вниз. И нажимай на всё подряд 🤍</p>
+        <div class="scroll-hint reveal">↓</div>
+      </div>
+    </section>
+
+    <!-- ============ ГЛАВА 1. Ночь, 3 мая ============ -->
+    <section class="chapter night" id="ch1">
+      <div class="stars" id="stars"></div>
+      <div class="wrap">
+        <p class="kicker reveal">Глава 1 · 3 мая, ночь</p>
+        <h2 class="title reveal">Кто-то не спал</h2>
+        <p class="text reveal">Ты сидела и учила ЕГЭ. А я написал тебе. Нажми на собаку.</p>
+
+        <div class="tg reveal" id="chat">
+          <div class="tg-head">
+            <span class="tg-back">‹</span>
+            <span class="tg-ava">💘</span>
+            <span class="tg-who">
+              <span class="tg-name">валерия</span>
+              <span class="tg-status" id="tgStatus">в сети</span>
+            </span>
+          </div>
+          <div class="tg-body">
+            <div class="tg-date">3 мая</div>
+
+            <div class="tg-row out" id="tgRow1">
+              <button class="tg-sticker" id="dogSticker" aria-label="Собака">
+                <img src="img/dog-welcome.png" alt="Стикер с собакой">
+                <span class="pill">3:47 <i class="ticks">✓✓</i></span>
+              </button>
+            </div>
+
+            <div class="tg-row out" id="tgRow2">
+              <div class="tg-bubble">приу, норм собака<span class="tg-time">3:47 <i class="ticks">✓✓</i></span></div>
+            </div>
+
+            <div class="tg-slot">
+              <div class="tg-row in" id="tgTyping">
+                <div class="tg-bubble"><span class="typing-dots"><i></i><i></i><i></i></span></div>
+              </div>
+              <div class="tg-row in" id="tgThanks">
+                <div class="tg-bubble">Спасибо<span class="tg-time">3:47</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="tg-input"><span>📎</span><span class="tg-ph">Сообщение</span><span>🎤</span></div>
+        </div>
+
+        <p class="text reveal">Тогда я ещё не знал, что это был лучший «Спасибо» в моей жизни.</p>
+      </div>
+    </section>
+
+    <!-- ============ ГЛАВА 2. Первая встреча, 9 мая ============ -->
+    <section class="chapter warm" id="ch2">
+      <div class="wrap">
+        <p class="kicker reveal">Глава 2 · 9 мая</p>
+        <h2 class="title reveal">Первая встреча</h2>
+        <p class="text reveal">Мы ехали за Лизой. Но Лиза слилась. Остались только ты и я.</p>
+        <p class="text reveal">Ты рассказывала мне всё на свете. А я молчал и смотрел тебе в глаза. Потом выяснилось, что почти всю дорогу.</p>
+
+        <div class="circle-wrap reveal">
+          <div class="circle" data-video>
+            <video src="video/circle-meeting.mp4" poster="img/poster-meeting.jpg" playsinline preload="metadata"></video>
+            <div class="play">▶</div>
+          </div>
+          <p class="caption">Нажми, чтобы включить кружок</p>
+        </div>
+
+        <div class="say-card reveal">
+          <div class="say-bubble" id="sayBubble">Игнат:</div>
+          <button class="btn" id="sayBtn">Сказать что-нибудь</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ГЛАВА 3. Цуефа и вопрос ============ -->
+    <section class="chapter dusk" id="ch3">
+      <div class="wrap">
+        <p class="kicker reveal">Глава 3 · через две недели</p>
+        <h2 class="title reveal">Цуефа</h2>
+        <p class="text reveal">Ты поругалась с родителями, и я увёз тебя кататься. Привёз к общаге за десять минут до закрытия, и ты сказала: «Давай на цуефа».</p>
+
+        <div class="card-box reveal" id="rps">
+          <p class="card-title">Твой ход, котёнок</p>
+          <div class="rps-buttons">
+            <button class="rps-btn" data-pick="rock" aria-label="Камень">✊</button>
+            <button class="rps-btn" data-pick="scissors" aria-label="Ножницы">✌️</button>
+            <button class="rps-btn" data-pick="paper" aria-label="Бумага">✋</button>
+          </div>
+          <p class="rps-result" id="rpsResult"></p>
+        </div>
+
+        <div id="afterRps" class="after" hidden>
+          <p class="text">Ты выиграла и убежала в общагу за вещами. Выбежала уже под закрытие, села в машину и сказала: «А я передумала. Я не хочу домой».</p>
+          <p class="text">Мы ещё покатались, а потом уехали в лес и легли спать в машине. И вот там, в багажнике, обнимаясь, я спросил тебя…</p>
+
+          <div class="card-box" id="proposal">
+            <p class="card-title big" id="proposalTitle">Лера, давай встречаться?</p>
+            <div class="arena" id="arena">
+              <button class="btn yes" id="yesBtn">Да</button>
+            </div>
+            <button class="btn no" id="noBtn">Нет</button>
+            <p class="proposal-note" id="proposalNote"></p>
+            <button class="btn ghost" id="waitBtn" hidden>Прошло время…</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ГЛАВА 4. Наши дороги ============ -->
+    <section class="chapter cream" id="ch4">
+      <div class="wrap">
+        <p class="kicker reveal">Глава 4 · лето и осень</p>
+        <h2 class="title reveal">Наши дороги</h2>
+        <p class="text reveal">Поле, лес, машина, кино и чипсы. Свайпай фотографии →</p>
+      </div>
+
+      <div class="carousel reveal" id="car1">
+        <figure class="slide">
+          <img src="img/field-path.jpg" alt="Тропинка в поле" loading="lazy">
+          <figcaption>Это мы впервые в поле, впоследствии — в культовом для нашего лета месте</figcaption>
+        </figure>
+        <figure class="slide">
+          <img src="img/field-hill.jpg" alt="Лера на холме у реки" loading="lazy">
+          <figcaption>Тот самый четверг. Я рад, что именно я был рядом в тот день</figcaption>
+        </figure>
+        <figure class="slide">
+          <img src="img/trunk.jpg" alt="Багажник с пледом" loading="lazy">
+          <figcaption>Forester стал нашим домом на колёсах, в котором я мог хоть на пару часов отвлечь тебя от беспросветной зубрёжки ЕГЭ</figcaption>
+        </figure>
+        <figure class="slide">
+          <img src="img/movie-car.jpg" alt="Кино в машине" loading="lazy">
+          <figcaption>Первые поездки в Зудилово, первые «обнимания» на заднем ряду 🤫</figcaption>
+        </figure>
+      </div>
+      <div class="dots" id="dots1"></div>
+
+      <div class="wrap">
+        <div class="card-box light reveal">
+          <p class="card-title">Отдельно про гардероб</p>
+          <p class="text small wardrobe">Ты помогла мне стать ещё лучше рядом с тобой. Конечно, сравняться с твоей красотой, как я всегда говорю, — просто невероятно, но тем не менее ты показала мне такой стиль, о каком я никогда не думал. Я не мог даже представить, что когда-то куплю широкие джинсы, а теперь не могу представить, что когда-то перелезу обратно в спортивки.</p>
+          <button class="btn ghost" id="trackBtn">Надеть спортивки 🩳</button>
+          <p class="proposal-note" id="trackNote"></p>
+        </div>
+      </div>
+
+      <!-- Секрет: маленькая собака, которую можно не заметить -->
+      <button class="secret-dog" id="secretDog" aria-label="Собака">
+        <img src="img/dog-welcome.png" alt="">
+      </button>
+    </section>
+
+    <!-- ============ ГЛАВА 5. Горный Алтай ============ -->
+    <section class="chapter altai" id="ch5">
+      <div class="hero-photo reveal">
+        <img src="img/altai-pool.jpg" alt="Вид на Катунь и горы" loading="lazy">
+        <div class="hero-text">
+          <p class="kicker light">Глава 5 · твой день рождения</p>
+          <h2 class="title light">Горный Алтай</h2>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <p class="text reveal">Великолепная дорога с тобою за руку, очень красивая база и наш уютный домик, вайбовые вечера за обсуждением всего подряд на веранде и, конечно же, наши уединения от всех 🤫🤫</p>
+        <p class="text reveal">И самое главное — мы с тобой вместе. Везде. Лучший день рождения, который я видел, и я в очередной раз благодарю судьбу за то, что именно мне досталось быть рядом!</p>
+      </div>
+
+      <div class="carousel reveal" id="car2">
+        <figure class="slide">
+          <img src="img/altai-river.jpg" alt="Река и горы" loading="lazy">
+          <figcaption>Искренне всегда мечтал разделить эти красоты Горного Алтая рядом с любимым человеком. В те выходные моя мечта сбылась</figcaption>
+        </figure>
+        <figure class="slide">
+          <img src="img/altai-us.jpg" alt="Мы вдвоём" loading="lazy">
+          <figcaption>Наше фото, которое ты первая поставила на аватарку. Может, это был маленький жест для тебя, но гигантский повод для радости для меня. Все твои подобные жесты всегда очень вдохновляют меня</figcaption>
+        </figure>
+        <figure class="slide">
+          <img src="img/altai-pines.jpg" alt="Сосны после дождя" loading="lazy">
+          <figcaption>Вид из нашей уютной спальни, из которой ни одному из нас никогда не хотелось выбираться</figcaption>
+        </figure>
+        <figure class="slide">
+          <img src="img/altai-food.jpg" alt="Завтрак" loading="lazy">
+          <figcaption>А это же наше любимое хобби — вкусно кушать 😋</figcaption>
+        </figure>
+        <figure class="slide">
+          <img src="img/altai-window.jpg" alt="Дождь за окном" loading="lazy">
+          <figcaption>Дождь придавал вайба нашим уединениям. Я чувствовал, будто я в кино — мне с трудом верилось в то, что со мной происходит</figcaption>
+        </figure>
+        <figure class="slide">
+          <img src="img/altai-cabins.jpg" alt="Домики в лесу" loading="lazy">
+          <figcaption>Пейзаж, однозначно входящий в топ пейзажей нашего лета</figcaption>
+        </figure>
+      </div>
+      <div class="dots" id="dots2"></div>
+    </section>
+
+    <!-- ============ ГЛАВА 6. Квиз ============ -->
+    <section class="chapter paper" id="ch6">
+      <div class="wrap">
+        <p class="kicker reveal">Глава 6 · проверка</p>
+        <h2 class="title reveal">Как хорошо ты меня знаешь?</h2>
+        <p class="text reveal">Шесть вопросов про нас. Неправильные ответы можно исправить 😌</p>
+        <div class="card-box light reveal" id="quiz"></div>
+      </div>
+    </section>
+
+    <!-- ============ ГЛАВА 7. Финал ============ -->
+    <section class="chapter finale" id="ch7">
+      <div class="wrap">
+        <p class="kicker light reveal">Финал · 26.12.2026</p>
+        <h2 class="title light reveal">С полугодовщиной, зайка</h2>
+
+        <img class="round-photo reveal" src="img/circle-kiss.jpg" alt="Мы" loading="lazy">
+
+        <div class="envelope-wrap reveal" id="envWrap">
+          <button class="envelope" id="envelope" aria-label="Открыть письмо">
+            <span class="env-flap"></span>
+            <span class="env-sheet"></span>
+            <span class="env-front"></span>
+            <span class="env-text">Для моей милашки</span>
+            <span class="env-seal">♥</span>
+          </button>
+          <p class="env-hint" id="envHint">Нажми на конверт</p>
+        </div>
+
+        <div class="letter" id="letter">
+          <p>Лера, зайчик. Ты моё счастье и моё сокровище, которое, к счастью, мне посчастливилось найти полгода назад.</p>
+          <p>Я просто отправил тебе стикер собаки, а ты рассказала мне про ЕГЭ, про АКПЛ, Владивосток, ЛИИН и ещё кучу всего. Ты записывала смешные голосовые по 15 минут, которые я, пьяный, с искренним интересом слушал в 5 утра. Ты — тот самый человек, который заставил меня с трепетом смотреть на телефон каждые 10 секунд в ожидании нового уведомления от тебя, чтобы просто знать, как дела у моей малышки.</p>
+          <p>Спасибо за все поля и леса, семейные посиделки, знакомство с твоим миром и за возможность стать для тебя крепкой опорой. Спасибо даже за то, что отказала мне в тот самый четверг, спасибо просто за то, что ты рядом. Как говорится: однажды она спросила, люблю ли я её? А я в этот момент стоял и пытался понять, люблю ли я вообще что-то кроме неё.</p>
+          <p>Мы оба сильно повзрослели за это время, и мне это безумно нравится, поэтому я хочу проводить с тобой и дальше каждую следующую секунду своей жизни.</p>
+          <p class="sign">ятл &lt;3</p>
+        </div>
+
+
+        <div class="after-letter" id="afterLetter">
+          <div class="coupon reveal" id="coupon">
+            <div class="coupon-left">
+              <p class="coupon-small">Купон</p>
+              <p class="coupon-big">Романтичный вечер</p>
+              <p class="coupon-small">Действует бессрочно. Предъявить Игнату</p>
+            </div>
+            <button class="coupon-btn" id="couponBtn">Активировать</button>
+          </div>
+          <p class="proposal-note light" id="couponNote"></p>
+
+          <p class="the-end reveal">Страницы дальше пока пустые.<br>Давай заполнять их вместе 🤍</p>
+
+          <p class="together-final reveal">Мы вместе уже <b id="tgFinal">0 дней</b> — и это только начало</p>
+        </div>
+        <p class="ps" id="ps" hidden>P.S. В этой истории спряталась собака. Найдёшь?</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Секретное окно (открывается, когда найдена собака) -->
+  <div id="modal" class="modal" hidden>
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose" aria-label="Закрыть">✕</button>
+      <h3>Нашла! 🐶</h3>
+      <div class="modal-dogs">
+        <img src="img/dog-puppies.jpg" alt="Щенки">
+        <img src="img/dog-dachshund.jpg" alt="Такса">
+      </div>
+      <p>«Это оч круто» — официальный мем нашей пары.<br>А ещё держи секретный кружок 🎁</p>
+      <div class="circle small" data-video>
+        <video src="video/circle-tree.mp4" poster="img/poster-tree.jpg" playsinline preload="none"></video>
+        <div class="play">▶</div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <!-- Полоса прогресса и снег -->
+  <div id="progress"><span></span></div>
+  <canvas id="snow" aria-hidden="true"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
